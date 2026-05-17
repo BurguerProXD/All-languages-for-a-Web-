@@ -1,7 +1,7 @@
 # Web en cada lenguaje
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue?style=for-the-badge)
-![Lenguajes](https://img.shields.io/badge/lenguajes-14-2196F3?style=for-the-badge)
+![Lenguajes](https://img.shields.io/badge/lenguajes-24-2196F3?style=for-the-badge)
 ![Dificultad máxima](https://img.shields.io/badge/dificultad%20m%C3%A1xima-301%2F300-red?style=for-the-badge)
 
 Implementación de la misma página web estándar utilizando la mayor variedad posible de lenguajes de programación. El objetivo es analizar cómo cada ecosistema resuelve una tarea idéntica, desde los lenguajes más accesibles hasta aquellos considerados esotéricos.
@@ -36,7 +36,7 @@ La única diferencia radica en el código fuente que genera o sirve dicha interf
 | 12 | Bash (netcat) | [`bash-nc/server.sh`](bash-nc/server.sh) | 200/300 | Completo |
 | 13 | Brainfuck | [`brainfuck/hello.bf`](brainfuck/hello.bf) | 300/300 | Muestra un "Hola mundo" |
 | 14 | Malbolge | [`malbolge/hola.mal`](malbolge/hola.mal) | 301/300 | No funcional |
-
+|etc | COBOL, Ada, Pascal, Haskell, Erlang, Prolog, Common Lisp, C y Assembly (x86_64 Linux)
 La escala de dificultad es subjetiva y toma en cuenta la complejidad del lenguaje, la configuración necesaria y la facilidad para generar contenido web.
 
 ---
