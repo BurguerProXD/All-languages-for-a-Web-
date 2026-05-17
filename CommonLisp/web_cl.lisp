@@ -1,0 +1,16 @@
+(require :sb-bsd-sockets)
+(use-package :sb-bsd-sockets)
+
+(defun main ()
+  (let ((sock (make-instance 'inet-socket :type :stream :protocol :tcp)))
+    (setf (sockopt-reuse-address sock) t)
+    (socket-bind sock #(127 0 0 1) 8080)
+    (socket-listen sock 1)
+    (format t "Listening on port 8080...~%")
+    (let ((client (socket-accept sock)))
+      (let ((response "HTTP/1.1 200 OK\r\nContent-Type: text/html\r\nContent-Length: 255\r\n\r\n<!DOCTYPE html><html><head><title>Common Lisp</title></head><body style='background-color:blue;color:white;'><h1>Common Lisp</h1><button onclick=\"alert('¡Hola desde Common Lisp!')\">Saludar</button></body></html>"))
+        (socket-send client response nil))
+      (socket-close client))
+    (socket-close sock)))
+
+(main)
